@@ -7,8 +7,7 @@ This project focuses on cleaning and preprocessing a raw dataset to make it suit
 
 The main objective of this project is to learn and implement the essential steps of data cleaning and preprocessing. It aims to transform messy raw data into a structured, consistent, and analysis-ready format. The project also helps in understanding how preprocessing improves model accuracy and ensures reliable analysis results.
 
-**Tools and Libraries Used
-**
+**Tools and Libraries**
 The project is implemented in Python using libraries such as Pandas and NumPy for data manipulation, Matplotlib and Seaborn for data visualization, and Scikit-learn for encoding and scaling techniques.
 
 **Steps in the Project**
